@@ -19,6 +19,10 @@ Version 0.2 adopts **Strategy C — minimal parallel development**: a minimal wo
 | Română | [Română](manifesto/README.ro.md) | Traducere — se solicită revizuire nativă |
 | Polski | [Polski](manifesto/README.pl.md) | Tłumaczenie — wymagana korekta native speakera |
 
+## Project notes
+
+Read the shared [project notes](notes/). Notes contain proposals, personal observations, possible improvements, and acceptance criteria that have not necessarily been adopted or verified. Contributors may propose additional notes as separate Markdown files.
+
 ## Project status
 
 R.AI.O.D. is an early research proposal. No production network exists, no hardware or monetary contribution is requested, and participation creates no commitment. Security, privacy, energy use, governance, and technical feasibility must be demonstrated experimentally.
