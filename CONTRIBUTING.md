@@ -24,11 +24,11 @@ The Italian document is the v0.2 source text. All other languages are marked for
 
 ## From notes to manifesto
 
-`NOTES.md` is an incubation space for personal notes, proposals, possible improvements, and acceptance criteria that have not yet been adopted or verified. Inclusion there does not make a proposal part of the manifesto and does not imply project consensus or successful validation.
+The [`notes/`](notes/) directory is an incubation space for personal notes, proposals, possible improvements, and acceptance criteria that have not yet been adopted or verified. Each proposal should use a separate, clearly named Markdown file so contributors can read, discuss, and extend the collection without conflating independent ideas. Inclusion there does not make a proposal part of the manifesto and does not imply project consensus or successful validation.
 
 When participatory contribution begins, the intended editorial path is:
 
-1. record the proposal in `NOTES.md`;
+1. record the proposal as a separate file in `notes/`;
 2. discuss and refine it with contributors;
 3. gather evidence or verify its acceptance criteria where applicable;
 4. propose its adoption through a pull request;
