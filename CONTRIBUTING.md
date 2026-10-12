@@ -22,6 +22,21 @@ The Italian document is the v0.2 source text. All other languages are marked for
 4. Avoid personal, confidential, or identifying data in examples and logs.
 5. Do not imply endorsement, operational readiness, or guaranteed feasibility.
 
+## From notes to manifesto
+
+`NOTES.md` is an incubation space for personal notes, proposals, possible improvements, and acceptance criteria that have not yet been adopted or verified. Inclusion there does not make a proposal part of the manifesto and does not imply project consensus or successful validation.
+
+When participatory contribution begins, the intended editorial path is:
+
+1. record the proposal in `NOTES.md`;
+2. discuss and refine it with contributors;
+3. gather evidence or verify its acceptance criteria where applicable;
+4. propose its adoption through a pull request;
+5. review and approve it through the project's agreed participatory process;
+6. integrate it into the manifesto and update every maintained translation consistently.
+
+The manifesto should remain stable and distinguish adopted principles from hypotheses, proposals, and unverified results.
+
 ## Safety and scope
 
 The initial worker is intended only for bounded, independent, low-risk test jobs. It must not execute arbitrary untrusted workloads. Participation must remain voluntary and revocable, with explicit resource limits and local control.
