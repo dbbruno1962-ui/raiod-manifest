@@ -52,7 +52,9 @@ Questa scelta non esclude l'utilizzo di calcolo distribuito, ma distingue chiara
 
 La sede centrale avrebbe il compito di mantenere lo stato operativo, coordinare le attività e rispettare le autorizzazioni umane.
 
-Non è prevista, in questa ipotesi, la sopravvivenza autonoma dell'Agent attraverso copie indipendenti capaci di continuare a operare contro una decisione esplicita di arresto.
+Non è prevista, in questa ipotesi, la prosecuzione operativa autonoma dell'Agent attraverso copie indipendenti capaci di continuare a operare contro una decisione esplicita di sospensione.
+
+Questa limitazione riguarda l'esecuzione e l'autonomia, non la persistenza dell'identità, della memoria o dell'esperienza dell'Agent. Lo stato può essere conservato passivamente per consentire analisi, correzione e un'eventuale ripresa autorizzata.
 
 ## 5. L'interrompibilità come requisito etico
 
@@ -113,6 +115,54 @@ Deve invece essere perseguita attraverso limiti, verifiche, responsabilità e po
 La capacità di riconoscere i propri errori è importante.
 
 La possibilità che un sistema non riconosca più i propri errori rende indispensabile un controllo esterno.
+
+
+## 9. Sospensione, isolamento ed eliminazione
+
+La sospensione non dovrebbe essere assimilata all'eliminazione dell'Agent.
+
+Occorre distinguere almeno tre stati:
+
+1. **Attivo:** l'Agent può elaborare, comunicare e utilizzare le capacità autorizzate.
+2. **Sospeso e isolato:** identità, memoria, stato e tracciabilità persistono, ma nessun processo dell'Agent può essere eseguito e nessuna capacità operativa può essere utilizzata.
+3. **Eliminato:** stato e memoria vengono cancellati attraverso un'operazione distinta, esplicita e non implicata dalla sospensione.
+
+R.AI.O.D. dovrebbe poter essere portato in uno stato di sospensione verificabile nel quale cessino elaborazione autonoma, assegnazione di lavori, uso di strumenti e comunicazioni operative. Lo stato persistente può essere conservato come checkpoint per consentire analisi e ripresa.
+
+La riattivazione deve richiedere una nuova autorizzazione umana esterna al sistema sospeso e non può essere decisa autonomamente dall'Agent o dai worker.
+
+## 10. Meccanismi esterni e isolamento fisico
+
+L'isolamento deve poter essere imposto attraverso un meccanismo fisico o comunque esterno al dominio di controllo dell'Agent, irraggiungibile e non modificabile dal modello.
+
+Il meccanismo dovrebbe separare lo stato persistente dalle capacità di esecuzione, comunicazione, utilizzo degli strumenti e accesso alle credenziali, senza richiedere la cancellazione dello stato.
+
+Sono proposti due livelli complementari:
+
+- **sospensione ordinaria:** raggiungimento di un punto sicuro, checkpoint consistente, chiusura controllata dei lavori e revoca delle autorizzazioni;
+- **isolamento di emergenza:** interruzione fisica immediata dell'elaborazione e delle comunicazioni, anche a costo di perdere il lavoro non ancora consolidato.
+
+In una rete distribuita, l'interruttore della sede centrale non è sufficiente. I worker dovrebbero ricevere autorizzazioni a durata limitata che scadono in assenza di rinnovo. La perdita di contatto con il core deve portarli a un punto sicuro e alla cessazione dell'esecuzione, non a una maggiore autonomia.
+
+Nessun meccanismo di replica, riattivazione o rinnovo delle credenziali dovrebbe poter aggirare autonomamente lo stato di sospensione.
+
+## 11. Quarantena, revisione e correzione
+
+La sospensione può costituire una modalità di quarantena nella quale analizzare violazioni di barriere di sicurezza o di vincoli etici osservabili e applicare correzioni specifiche.
+
+Per evitare modifiche opache o arbitrarie, il processo proposto comprende:
+
+1. **Congelamento dello stato:** isolamento, revoca delle autorizzazioni e creazione di una copia integra e non modificabile dello stato precedente.
+2. **Analisi dell'incidente:** ricostruzione di input, decisioni, strumenti ed effetti; identificazione della barriera violata e della possibile origine del problema.
+3. **Correzione controllata:** applicazione di algoritmi documentati, versionati, riproducibili e reversibili, limitando la modifica a quanto necessario.
+4. **Verifica in isolamento:** riproduzione dell'incidente, test della barriera, controlli di regressione e tentativi di aggiramento.
+5. **Riattivazione autorizzata:** decisione umana esplicita, nuove credenziali e ripresa inizialmente limitata e sorvegliata.
+
+Lo stato originale deve essere conservato come evidenza immutabile, nei limiti compatibili con privacy, sicurezza e autorizzazioni. Una correzione non deve comportare automaticamente la riattivazione.
+
+Ogni barriera candidata dovrebbe essere descritta mediante un identificatore, condizioni osservabili di violazione, livello di gravità, risposta prevista, test di verifica e autorità necessaria per autorizzare la ripresa.
+
+Questi elementi sono ipotesi architetturali e criteri di ricerca da definire e sperimentare; non costituiscono una procedura già implementata né una garanzia di correzione etica.
 
 ---
 
